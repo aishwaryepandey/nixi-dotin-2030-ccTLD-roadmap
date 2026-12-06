@@ -1,0 +1,14 @@
+registry,tld,region,selected,registrations,as_of,population_m_approx,source_id,definition_note,confidence
+India (NIXI),.in,Asia-Pacific,Y,4000000,2026-09-30,1450,S01,DNIB figure rounded to 0.1M; NIXI states 'over 3.9M' in Jun 2026 (S03),Medium
+China (CNNIC),.cn,Asia-Pacific,Y,20900000,2026-09-30,1408,S01,DNIB/ZookNIC rounded to 0.1M,Medium
+Japan (JPRS),.jp,Asia-Pacific,Y,1901067,2026-10-01,123,S07,Registry-published exact count; includes organisational JP,High
+South Korea (KISA),.kr + .한국,Asia-Pacific,Y,1101000,2026-06-30,51.7,S10,Combined .kr and .한국; date earlier than other rows,Medium
+Australia (auDA),.au,Asia-Pacific,Y,4400000,2026-09-30,27.5,S01,DNIB/ZookNIC rounded to 0.1M,Medium
+Singapore (SGNIC),.sg,Asia-Pacific,Y,202695,2025-09-30,6.0,S11,Registry-published; one year older than other rows,Medium
+Netherlands (SIDN),.nl,Europe,Y,6200000,2026-09-30,18.0,S01,DNIB/ZookNIC rounded to 0.1M; global benchmark for DNSSEC and registrar incentives,Medium
+Germany (DENIC),.de,Europe,N,18300000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium
+United Kingdom (Nominet),.uk,Europe,N,10700000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium
+Russia (CCT),.ru,Europe,N,7000000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium
+Brazil (NIC.br),.br,Americas,N,6000000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium
+France (AFNIC),.fr,Europe,N,4600000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium
+European Union (EURid),.eu,Europe,N,3700000,2026-09-30,,S01,Context only (top-10 ccTLD),Medium

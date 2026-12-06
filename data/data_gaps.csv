@@ -1,0 +1,9 @@
+indicator,why_it_matters,candidate_public_source,status,planned_approach
+.IN second-level DNSSEC signing rate,Core DNS security indicator; .nl and .se exceed 50 percent,OpenINTEL; APNIC Labs; registry zone data under NIXI authorisation,Not collected,Request or measure via sampling; report with limitations
+.IN IDN registrations and share,Measures multilingual adoption,NIXI registry statistics (request); IANA root zone for IDN ccTLD list,Not collected,Ask NIXI mentor whether aggregate counts can be shared
+Universal Acceptance readiness of .IN domains,Email and software acceptance of IDNs,UASG UA readiness reports and tests,Not collected,Run UASG-style tests on a small sample and document method
+Registrar count and concentration for .IN,Registrar ecosystem health,NIXI accredited registrar list,Not collected,Compile from public list on registry.in
+Renewal rate for .IN,Retention indicator,DNIB renewal data where available; registry,Not available,Renewal not published for .IN in DNIB top-10 text retrieved
+DNS abuse statistics for ccTLDs,Abuse mitigation benchmarking,APWG; Spamhaus TLD reports; Interisle; ICANN DAAR covers gTLDs only,Not collected,Use phishing or malware feeds with caution; label as third-party
+DNS resilience (nameserver diversity) for .IN,DNS resilience,RIPEstat and RouteViews (tools used during internship); IANA nameserver list,Partly available,Four nameservers with IPv4 and IPv6 listed at IANA; anycast footprint to be analysed
+Comparable data for .au .cn .nl growth history,Time-series comparison,Registry annual reports (auDA CNNIC SIDN),Not collected,Collect annual figures from registry reports in next stage

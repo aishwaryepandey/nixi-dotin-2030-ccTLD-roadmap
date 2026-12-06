@@ -1,0 +1,18 @@
+tld,date,registrations,basis,source_id,note
+.in,2021-06-19,2700000,reported,S04,'surpassed 2.7 million' (NIXI)
+.in,2024-10-30,4100000,reported,S05,CEO: '41 lakh domains booked'
+.in,2024-12-31,4100000,reported,S06,DNIB figure quoted by DomainIncite
+.in,2026-06-19,3900000,reported,S03,'over 39 lakh' - a floor not an exact count
+.in,2026-09-30,4000000,reported,S01,DNIB rounded to 0.1M
+.jp,2025-01-01,1778823,derived,S08,1825932 minus reported YoY increase of 47109
+.jp,2025-06-01,1800706,reported,S19,JPRS announcement
+.jp,2026-01-01,1825932,reported,S08,JPRS Registry Report 2025
+.jp,2026-09-01,1890104,reported,S09,Secondary citation of JPRS statistics
+.jp,2026-10-01,1901067,reported,S07,JPRS statistics page
+.kr,2018-12-31,1602000,reported,S10,Historic peak per KISA
+.kr,2024-12-31,1068000,derived,S10,1101000 minus H1-2026 (+18000) minus 2025 (+15000)
+.kr,2025-12-31,1083000,derived,S10,1101000 minus H1-2026 (+18000)
+.kr,2026-06-30,1101000,reported,S10,.kr and .한국 combined
+.sg,2025-07-31,202758,reported,S11,SGNIC monthly statistics
+.sg,2025-08-31,203000,reported,S11,SGNIC monthly statistics
+.sg,2025-09-30,202695,reported,S11,SGNIC monthly statistics

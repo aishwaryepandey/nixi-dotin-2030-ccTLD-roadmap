@@ -1,0 +1,8 @@
+pillar,kpi,baseline,baseline_source,proposed_2030_target,status,rationale
+Growth,Registrations in .IN,4.0M (Sep 2026),S01,6.0M by end-2030,Proposal for discussion,About 10 percent annual growth from Sep 2026 matches MeitY's stated double-digit ambition (S13)
+Growth,Registrations per 1000 people,2.8,Derived from S01 and approximate population,Above 4.0,Proposal for discussion,Narrows gap with .au (about 160) only modestly; focuses on achievable step
+Transparency,Public registration statistics,Annual rounded figure,S03 and S06,Quarterly exact counts with dated series,Proposal for discussion,.jp and .sg publish regular statistics (S07 and S11)
+Multilingual,Languages supported,22,S03,22 with published per-script registration counts,Proposal for discussion,Support is stated; adoption is not measurable from public data
+Security,DNSSEC signed share of .IN domains,Unknown,Data gap,Measure baseline in 2027; set target after baseline,Proposal for discussion,.nl shows incentives drive signing (S14)
+Abuse,Published abuse and takedown metrics,None found,Data gap,Annual transparency report,Proposal for discussion,Builds on 2026 WHOIS screening platform (S03)
+Ecosystem,Universal Acceptance test coverage,Not measured,Data gap,Annual UA readiness assessment of sample,Proposal for discussion,Needed to evidence IDN usability

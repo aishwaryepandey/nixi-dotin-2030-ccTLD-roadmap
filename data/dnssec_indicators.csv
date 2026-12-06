@@ -1,0 +1,7 @@
+scope,indicator,value,unit,as_of,source_id,note
+.in,TLD zone signed with DS in root (secure delegation),Yes,text,2026-11-25,S12,DS 10094 algorithm 13 digest type 2 in IANA record
+.in,Registrar recognised for DNSSEC (NIC - Registrar of the Year Highest DNSSEC),Award,text,2026-06-19,S16,No signing percentage published
+.in,Share of .IN second-level domains signed,Not found,n/a,,,Data gap - measure with zone data or OpenINTEL if available
+.nl,Share of .nl domains DNSSEC-enabled,60,percent,2022-12,S14,'nearly 60%' per SIDN; registrar incentive scheme in place
+global,Share of domains with secure delegation,7,percent,2025,S15,Secondary citation of APNIC measurement
+global,Share of users behind DNSSEC-validating resolvers,36,percent,2025,S15,Secondary citation of APNIC measurement

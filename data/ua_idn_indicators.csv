@@ -1,0 +1,9 @@
+registry,indicator,value,unit,as_of,source_id,note
+.in,Indian languages supported for domain registration,22,count,2026-06,S03,NIXI statement; script-level IDN delegation status not yet verified against IANA root zone
+.in,.bharat IDN rollout history,Started with 5 languages; 22 stated by 2021,text,2021-06,S04,Official statement
+.in,IDN registrations as share of .IN base,Not published,n/a,,,Data gap - see data_gaps.csv
+.in,UA readiness of .IN-hosted services (email and web),Not yet measured,n/a,,,Data gap - UASG methodology to be applied in follow-up work
+.jp,Japanese-script general-use JP names,79253,count,2026-09-01,S09,Secondary citation; down from 80551 on 2026-01-01
+.jp,Japanese-script general-use JP names (Jan 2026),80551,count,2026-01-01,S09,Secondary citation
+.jp,General-use JP names total,1302374,count,2026-09-01,S09,Secondary citation
+.kr,IDN ccTLD .한국 combined with .kr in KISA reporting,Yes,text,2026-06,S10,2018 peak of 1.602M linked by KISA to Hangul domain discounts
